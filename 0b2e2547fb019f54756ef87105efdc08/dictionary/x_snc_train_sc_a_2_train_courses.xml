@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3d648e07fb059f54756ef87105efdce2" label="Train courses" max_length="40" name="x_snc_train_sc_a_2_train_courses" type="collection"/>
+</database>
