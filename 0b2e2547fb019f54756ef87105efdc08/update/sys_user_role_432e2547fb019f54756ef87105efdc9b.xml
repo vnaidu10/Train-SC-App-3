@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>z89W65Fo6jMbMeTfPMba4rEXCYxUfZ3Zby7mpe9pJrI=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_train_sc_a_2.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>vanitha.naidu@snc</sys_created_by>
+        <sys_created_on>2026-12-13 18:09:22</sys_created_on>
+        <sys_id>432e2547fb019f54756ef87105efdc9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_train_sc_a_2.user</sys_name>
+        <sys_package display_value="Train SC App 3" source="x_snc_train_sc_a_2">0b2e2547fb019f54756ef87105efdc08</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Train SC App 3">0b2e2547fb019f54756ef87105efdc08</sys_scope>
+        <sys_update_name>sys_user_role_432e2547fb019f54756ef87105efdc9b</sys_update_name>
+        <sys_updated_by>vanitha.naidu@snc</sys_updated_by>
+        <sys_updated_on>2026-12-13 18:09:22</sys_updated_on>
+    </sys_user_role>
+</record_update>

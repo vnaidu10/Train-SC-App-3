@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_train_sc_a_2.Train SL 3</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>Train SL 3</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var Train_SL_3 = Class.create();
+Train_SL_3.prototype = {
+    initialize: function() {
+    },
+
+    type: 'Train_SL_3'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>vanitha.naidu@snc</sys_created_by>
+        <sys_created_on>2026-12-13 18:10:01</sys_created_on>
+        <sys_id>144e2947fb019f54756ef87105efdc0a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Train SL 3</sys_name>
+        <sys_package display_value="Train SC App 3" source="x_snc_train_sc_a_2">0b2e2547fb019f54756ef87105efdc08</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Train SC App 3">0b2e2547fb019f54756ef87105efdc08</sys_scope>
+        <sys_update_name>sys_script_include_144e2947fb019f54756ef87105efdc0a</sys_update_name>
+        <sys_updated_by>vanitha.naidu@snc</sys_updated_by>
+        <sys_updated_on>2026-12-13 18:10:01</sys_updated_on>
+    </sys_script_include>
+</record_update>
