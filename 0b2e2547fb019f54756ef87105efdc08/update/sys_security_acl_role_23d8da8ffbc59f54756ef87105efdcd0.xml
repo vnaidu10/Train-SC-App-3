@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>tanner.newman</sys_created_by>
+        <sys_created_on>2026-12-13 21:15:54</sys_created_on>
+        <sys_id>23d8da8ffbc59f54756ef87105efdcd0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_train_sc_a_2_collab_test.x_snc_train_sc_a_2.admin</sys_name>
+        <sys_package display_value="Train SC App 3" source="x_snc_train_sc_a_2">0b2e2547fb019f54756ef87105efdc08</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Train SC App 3">0b2e2547fb019f54756ef87105efdc08</sys_scope>
+        <sys_security_acl display_value="x_snc_train_sc_a_2_collab_test">e3d8da8ffbc59f54756ef87105efdc93</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_23d8da8ffbc59f54756ef87105efdcd0</sys_update_name>
+        <sys_updated_by>tanner.newman</sys_updated_by>
+        <sys_updated_on>2026-12-13 21:15:54</sys_updated_on>
+        <sys_user_role display_value="x_snc_train_sc_a_2.admin" name="x_snc_train_sc_a_2.admin">cb2e2547fb019f54756ef87105efdc90</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
