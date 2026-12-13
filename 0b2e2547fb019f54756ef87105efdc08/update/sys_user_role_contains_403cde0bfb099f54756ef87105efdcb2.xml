@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_snc_train_sc_a_2.admin" name="x_snc_train_sc_a_2.admin">cb2e2547fb019f54756ef87105efdc90</contains>
+        <role display_value="admin" name="admin">2831a114c611228501d4ea6c309d626d</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>vanitha.naidu@snc</sys_created_by>
+        <sys_created_on>2026-12-13 21:30:25</sys_created_on>
+        <sys_id>403cde0bfb099f54756ef87105efdcb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_train_sc_a_2.admin.admin</sys_name>
+        <sys_package display_value="Train SC App 3" source="x_snc_train_sc_a_2">0b2e2547fb019f54756ef87105efdc08</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Train SC App 3">0b2e2547fb019f54756ef87105efdc08</sys_scope>
+        <sys_update_name>sys_user_role_contains_403cde0bfb099f54756ef87105efdcb2</sys_update_name>
+        <sys_updated_by>vanitha.naidu@snc</sys_updated_by>
+        <sys_updated_on>2026-12-13 21:30:25</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>
